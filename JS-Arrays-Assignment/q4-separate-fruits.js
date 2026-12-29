@@ -23,7 +23,30 @@ let fruitBasket = [];
 let vegetableBasket = [];
 
 // TODO: Write your logic here
+function isVegetable(item)
+{
+  isVegie=false;
+  for(let i=0;i<vegetableList.length;i++)
+  {
+    if(vegetableList[i]===item)
+    {
+      isVegie=true;
+      break;
+    }
+  }
+  return isVegie;
+}
 
+for(let i=0;i<items.length;i++)
+{
+  if(isVegetable(items[i]))
+     {
+    vegetableBasket.push(items[i])
+  }
+  else{
+    fruitBasket.push(items[i])
+  }
+}
 
 console.log("Fruits:  ", fruitBasket.join(" "));
 console.log("Vegetables:", vegetableBasket.join(" "));
