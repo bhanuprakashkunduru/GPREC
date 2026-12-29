@@ -24,6 +24,16 @@
 
 function fibonacciSeries(n) {
     // Write your logic here
+    let series=[];
+    a=0,b=1;
+    series=[a,b];
+    for(let i=2;i<n;i++)
+    {
+        let c=a+b;
+        series.push(c);
+        a=b;
+        b=c;
+    }
     return series;
 }
 
