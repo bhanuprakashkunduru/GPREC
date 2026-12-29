@@ -23,13 +23,14 @@ console.log("Original basket:", fruits.join(" "));
 
 // Initialize two pointers
 // TODO: Write your logic here
-
-
-
-
-
-
-
+let i=0,j=fruits.length-1;
+while(i<j){
+let temp=fruits[i];
+fruits[i]=fruits[j];
+fruits[j]=temp;
+i+=1;
+j-=1;
+}
 
 
 console.log("Reversed basket:", fruits.join(" "));
