@@ -25,6 +25,24 @@ let frequency = {};
 
 
 // TODO: Write your logic here
+for(let i=0;i<fruits.length;i++)
+{
+  if(Object.hasOwn(frequency,fruits[i]))
+  {
+    frequency[fruits[i]]+=1;
+  }
+  else{
+    frequency[fruits[i]]=1;
+  }
+}
+
+for(let item in frequency)
+{
+    if(frequency[item]>1)
+    {
+        console.log(`${item} = ${frequency[item]} times`)
+    }
+}
 
 
 
