@@ -25,7 +25,13 @@ let position = -1;
 
 
 // TODO: Write your logic here
-
+for(let i=0;i<fruits.length;i++){
+    if(fruits[i]===target){
+        found=true;
+        position=i;
+    }
+}
+    
 
 
 
