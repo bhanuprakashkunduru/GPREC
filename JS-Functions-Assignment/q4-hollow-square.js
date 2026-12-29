@@ -34,6 +34,30 @@
 
 function printHollowSquare(size) {
     // Write your logic here
+    let row = "";
+    for (let i = 0; i < size; i++) {
+        if (i == 0 || i == size - 1) {
+                for (let k = 0; k < size; k++) {
+                    row += "🍏";
+                }
+                console.log(row);
+                row = "";
+            }
+        else{
+        for (let j = 0; j < size; j++) {
+            
+            if (j === 0 || j === size - 1) {
+                row += "🍏 ";
+            }
+            else{
+                row+="  ";
+            }
+        }
+        console.log(row);
+        row="";
+    }
+    }
+
 }
 
 // Test cases
