@@ -21,6 +21,13 @@
 
 function factorial(n) {
     // Write your logic here
+    let i,result=1;
+    if(n===0 || n===1){
+        return 1;
+    }
+    for(i=n;i>=1;i--){
+        result*=i;
+    }
     return result;
 }
 
