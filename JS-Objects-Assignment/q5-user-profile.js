@@ -31,6 +31,8 @@
 
 function updateUser(user) {
     // Write your logic here
+    user.city="Banglore";
+    user.age=user.age+1;
     return user;
 }
 
