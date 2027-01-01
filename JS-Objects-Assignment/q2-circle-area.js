@@ -31,6 +31,7 @@ const circle = {
     radius: 0,
     getArea() {
         // Write your logic here
+        let area=Math.round(Math.PI*this.radius*this.radius*100)/100;
         return area;
     }
 };
