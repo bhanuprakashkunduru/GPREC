@@ -33,6 +33,7 @@
 
 function getEmployeeLocation(employee) {
     // Write your logic here
+    let location=employee.department.location;
     return location;
 }
 
