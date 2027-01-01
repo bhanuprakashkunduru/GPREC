@@ -32,6 +32,8 @@
 
 function getBookDetails(book) {
     // Write your logic here
+    ({ title,author,year,price } = book);
+    let details=`Title: ${title} | Author: ${author} | Year: ${year} | Price: ${price}`
     return details;
 }
 
