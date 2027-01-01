@@ -29,6 +29,12 @@
 
 function getTotalItems(inventory) {
     // Write your logic here
+    let total=0;
+    let value="";
+    for(let i of Object.values(inventory))
+    {
+        total+=i;
+    }
     return total;
 }
 
