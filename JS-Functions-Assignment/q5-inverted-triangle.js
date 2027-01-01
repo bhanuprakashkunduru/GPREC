@@ -39,6 +39,20 @@
 
 function printVPattern(rows) {
     // Write your logic here
+    
+    for(let i=rows;i>=1;i--){
+        let row="";
+        for(let star=0;star<rows-i+1;star++){
+            row+="*";
+        }
+        for(let space=1;space<=(2*i)-2;space++){
+            row+=" ";
+        }
+        for(let star=0;star<rows-i+1;star++){
+            row+="*";
+        }
+        console.log(row);
+    }
 }
 
 // Test cases
